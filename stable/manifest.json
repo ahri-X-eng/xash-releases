@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "stable",
-  "published": "2026-11-30T12:55:14Z",
-  "expires": "2027-02-28T12:55:14Z",
+  "published": "2026-11-30T19:05:01Z",
+  "expires": "2027-02-28T19:05:01Z",
   "android": {
     "version": "1.14.0",
     "build": 163,
