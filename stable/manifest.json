@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "stable",
-  "published": "2026-12-06T07:56:00Z",
-  "expires": "2027-03-06T07:56:00Z",
+  "published": "2026-12-15T18:32:35Z",
+  "expires": "2027-03-15T18:32:35Z",
   "android": {
     "version": "1.16.0",
     "build": 166,
@@ -143,5 +143,15 @@
         ]
       }
     ]
+  },
+  "geoSnapshots": {
+    "site": {
+      "tag": "20261208070826",
+      "sha256": "8ea326363e981660d6cf90ea0d5554f1ed9f8fcfdbb3abee1085a8eaa910dc99"
+    },
+    "ip": {
+      "tag": "202612030025",
+      "sha256": "00e3003d790c8e28cc5a177d296226dc0f630c296382abd00e6222064ecdc5a0"
+    }
   }
 }
