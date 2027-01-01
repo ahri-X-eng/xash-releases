@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "test",
-  "published": "2027-01-01T21:59:22Z",
-  "expires": "2027-04-01T21:59:22Z",
+  "published": "2027-01-01T22:18:35Z",
+  "expires": "2027-04-01T22:18:35Z",
   "android": {
     "version": "1.17.2",
     "build": 177,
